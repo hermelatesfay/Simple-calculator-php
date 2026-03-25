@@ -1,0 +1,57 @@
+body{
+    background-color: rgb(207, 203, 203);
+}
+.container{
+    margin:auto;
+    border:2px solid black;
+    width:30vw;
+    height:70vh;
+    border-radius: 5px;
+    background-color: rgb(200, 227, 246);
+    box-shadow: 20px 20px 10px rgba(0, 0, 0, 0.3);
+    margin-top: 100px;
+}
+h1{
+    text-align: center;
+}
+.value{
+    margin-left: 70px;
+    font-size: 17px;
+    font-weight: 600;
+   
+}
+.sign{
+    margin-left: 70px;
+    font-size: 17px;
+    font-weight: 600;
+}
+.input{
+    width:50%;
+}
+.operator{
+    margin-right: 30px;
+}
+.calc{  
+    border:1px solid black;
+    margin-left: 40%;
+    background-color: rgba(246, 249, 249, 0.808);
+    padding: 10px 20px;
+    font-size: 15px;
+    font-weight: 600;
+}
+.calc:hover{
+    background-color: bisque;
+}
+h3{
+    margin-left: 70px;
+}
+
+.answer{
+    width:50%;
+    padding:30px;
+    border-radius: 5px;
+    background-color: rgb(253, 250, 250);
+    margin-left: 80px;
+    text-align: center;
+    font-size: 23px;
+}
